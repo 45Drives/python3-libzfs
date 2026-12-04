@@ -56,6 +56,7 @@ jobs:
           for OS in \
             ubuntu-focal \
             ubuntu-jammy \
+            debian-bookworm \
             debian-trixie \
             rocky-el8 \
             rocky-el9
@@ -68,7 +69,7 @@ jobs:
             fi
           done
 
-          echo "All five build metadata files found."
+          echo "All six build metadata files found."
 
       - name: Run sign playbook
         uses: 45drives/actions/ansible-playbook@main

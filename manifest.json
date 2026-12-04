@@ -22,6 +22,10 @@
             "zfsutils-linux (>= 2.4)",
             "zfsutils-linux (<< 2.5)"
         ],
+        "debian_bookworm": [
+            "zfsutils-linux (>= 2.4)",
+            "zfsutils-linux (<< 2.5)"
+        ],
         "debian_trixie": [
             "zfsutils-linux (>= 2.4)",
             "zfsutils-linux (<< 2.5)"
@@ -51,6 +55,11 @@
             "group": "rocky",
             "os_name": "rocky-el9",
             "image": "ci.cr.45d.io/ci/zfs/rocky-el9:1"
+        },
+        {
+            "group": "debian",
+            "os_name": "debian-bookworm",
+            "image": "ci.cr.45d.io/ci/zfs/debian-bookworm:2"
         },
         {
             "group": "debian",
