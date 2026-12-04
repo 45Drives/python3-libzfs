@@ -59,7 +59,7 @@
         {
             "group": "debian",
             "os_name": "debian-bookworm",
-            "image": "ci.cr.45d.io/ci/zfs/debian-bookworm:2"
+            "image": "ci.cr.45d.io/ci/zfs/debian-bookworm:1"
         },
         {
             "group": "debian",
