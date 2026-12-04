@@ -1,3 +1,3 @@
-## Py-libzfs 2.4.1-7
+## Py-libzfs 2.4.1-8
 
-* build for 2.4 ZFS
+* build for ZFS 2.4 across el8, el9, focal, jammy, and trixie

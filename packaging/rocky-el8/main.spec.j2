@@ -7,6 +7,7 @@ URL: {{ git_url }}
 Source0: %{name}-%{version}.tar.gz
 BuildArch: {{ architecture.rocky }}
 Requires: {{ dependencies.rocky_common | join(',') }}
+BuildRequires: libzfs7-devel >= 2.4, libzfs7-devel < 2.5
 
 BuildRoot: %{_tmppath}/%{name}-%{version}-%{release}-root
 
@@ -33,6 +34,8 @@ rm -rf $RPM_BUILD_ROOT
 %files -f INSTALLED_FILES
 
 %changelog
+* Fri Dec 04 2026 Jordan Keough <jkeough@45drives.com> 2.4.1-8
+- build for ZFS 2.4 across el8, el9, focal, jammy, and trixie
 * Tue Nov 17 2026 Brett Kelly <bkelly@45drives.com> 2.4.1-5
 - update install deps for el and ubuntu
 * Tue Aug 04 2026 Jordan Keough <jkeough@45drives.com> 2.4.1-4

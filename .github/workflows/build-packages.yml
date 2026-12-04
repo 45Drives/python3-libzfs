@@ -54,9 +54,10 @@ jobs:
           UUID="${{ needs.prebuild.outputs.uuid }}"
 
           for OS in \
+            ubuntu-focal \
             ubuntu-jammy \
-            debian-bookworm \
             debian-trixie \
+            rocky-el8 \
             rocky-el9
           do
             FILE="/mnt/ci_artifacts/$UUID/output/$OS/build_info.json"
@@ -67,7 +68,7 @@ jobs:
             fi
           done
 
-          echo "All six build metadata files found."
+          echo "All five build metadata files found."
 
       - name: Run sign playbook
         uses: 45drives/actions/ansible-playbook@main

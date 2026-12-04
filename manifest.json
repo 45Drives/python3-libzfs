@@ -4,8 +4,8 @@
     "title": "Py-libzfs",
     "description": "python libzfs",
     "version": "2.4.1",
-    "build_number": "7",
-    "stable": true,
+    "build_number": "8",
+    "stable": false,
     "author": "Brett Kelly <bkelly@45drives.com>",
     "git_url": "https://github.com/45Drives/python3-libzfs",
     "license": "GPL-3.0+",
@@ -19,8 +19,8 @@
     },
     "dependencies": {
         "ubuntu_common": [
-            "zfsutils (>= 2.4)",
-            "zfsutils (<< 2.5)"
+            "zfsutils-linux (>= 2.4)",
+            "zfsutils-linux (<< 2.5)"
         ],
         "debian_trixie": [
             "zfsutils-linux (>= 2.4)",
@@ -34,18 +34,23 @@
     "builds": [
         {
             "group": "ubuntu",
+            "os_name": "ubuntu-focal",
+            "image": "ci.cr.45d.io/ci/zfs/ubuntu-focal:1"
+        },
+        {
+            "group": "ubuntu",
             "os_name": "ubuntu-jammy",
             "image": "ci.cr.45d.io/ci/zfs/ubuntu-jammy:1"
         },
         {
             "group": "rocky",
-            "os_name": "rocky-el9",
-            "image": "ci.cr.45d.io/ci/zfs/rocky-el9:1"
+            "os_name": "rocky-el8",
+            "image": "ci.cr.45d.io/ci/zfs/rocky-el8:1"
         },
         {
-            "group": "debian",
-            "os_name": "debian-bookworm",
-            "image": "ci.cr.45d.io/ci/zfs/debian-bookworm:1"
+            "group": "rocky",
+            "os_name": "rocky-el9",
+            "image": "ci.cr.45d.io/ci/zfs/rocky-el9:1"
         },
         {
             "group": "debian",
@@ -60,9 +65,9 @@
     "changelog": {
         "urgency": "medium",
         "version": "2.4.1",
-        "build_number": "7",
+        "build_number": "8",
         "date": null,
-        "packager": "Brett Kelly <bkelly@45drives.com>",
+        "packager": "Jordan Keough <jkeough@45drives.com>",
         "changes": []
     }
 }
