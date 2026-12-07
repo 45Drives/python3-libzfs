@@ -1,3 +1,3 @@
-## Py-libzfs 2.4.2-1
+## Py-libzfs 2.4.2-2
 
-* Bumping version fully/properly to trigger rebuild
+* Building for stable repo - focal, jammy, el8, el9, bookworm, trixie
